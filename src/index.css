@@ -1578,3 +1578,15 @@ footer {
   width: 56px;
   height: auto;
 }
+
+.tiny-sun {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  vertical-align: middle;
+}
+.banner-sun {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+}

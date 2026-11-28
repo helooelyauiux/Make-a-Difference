@@ -1409,7 +1409,7 @@ function App() {
               </div>
               <div className="collection-bottom">
                 <span>
-                  <span className="tiny-spark">✳</span> Different causes. One shared world.
+                  <img className="tiny-sun" src="/cards/sun.png" alt="" /> Different causes. One shared world.
                 </span>
                 <span>
                   {explored.size} of {causes.length} little possibilities explored{" "}
@@ -1424,7 +1424,7 @@ function App() {
             <section className="kindness-banner">
               <Doodle {...homeDoodles[6]} />
               <Doodle {...homeDoodles[7]} />
-              <div className="banner-flower">✳</div>
+              <img className="banner-sun" src="/cards/sun.png" alt="" />
               <div>
                 <p className="eyebrow">YOU DON’T HAVE TO DO EVERYTHING.</p>
                 <h2>
