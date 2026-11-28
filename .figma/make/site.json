@@ -1,0 +1,10 @@
+{
+  "description": "Explore an artistic, interactive card experience featuring playful animal illustrations and nature-inspired designs, with information revealed by flipping each card.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
