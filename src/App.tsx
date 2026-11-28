@@ -1475,7 +1475,7 @@ function App() {
             >
               ×
             </button>
-            <span className="modal-spark">✳</span>
+            <img className="modal-spark-img" src="/cards/sun.png" alt="" />
             <p className="eyebrow">A LITTLE KINDNESS, EXPLAINED</p>
             <h2 id="dialog-title">
               {dialog === "how" ? "Small steps. Real good." : "A softer spot for the world."}
