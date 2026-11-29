@@ -60,7 +60,7 @@ const causes: Cause[] = [
     description:
       "Help UNICEF deliver clean water, nutrition, health care, and protection to children and families affected by the crisis in Gaza.",
     organization: "UNICEF Philippines",
-    url: "https://donate.unicef.ph/campaign/gaza-crisis",
+    url: "https://www.unicef.org/emergencies/children-gaza-need-lifesaving-support",
   },
   {
     title: "Good things\nstart with water.",
