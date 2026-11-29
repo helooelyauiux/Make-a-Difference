@@ -1050,7 +1050,8 @@ function AboutPage() {
         <div className="about-copy">
           <p className="eyebrow">ABOUT ME</p>
           <h1 id="about-title" className="page-title">
-            Hi, I’m Elya<span className="title-period">.</span>
+            Hi, I’m <span className="title-period">Elya</span>
+            <span className="title-period">.</span>
           </h1>
           <p>
             There are many ways to support children and families affected by the crisis. Whether you give, share, or volunteer, every action helps. Here’s how you can show up and help provide urgent humanitarian aid through trusted organizations working on the ground to deliver food, clean water, health care, and protection to those who need it most.

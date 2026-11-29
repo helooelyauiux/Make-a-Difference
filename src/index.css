@@ -1646,3 +1646,7 @@ footer {
     height: 9px;
   }
 }
+
+.name-accent {
+  color: #3652b0;
+}
