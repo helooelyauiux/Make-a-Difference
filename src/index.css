@@ -1623,3 +1623,26 @@ footer {
     font-size: 11px;
   }
 }
+
+/* ── Phone fix: sun logo only, so "My little why nav" fits ───────── */
+@media (max-width: 760px) {
+  .brand > span {
+    display: none;
+  }
+  .header {
+    gap: 10px;
+  }
+  .header nav {
+    gap: 10px;
+    font-size: 10px;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+  }
+  .header nav > button:last-child {
+    display: flex;
+  }
+  .header nav svg {
+    width: 9px;
+    height: 9px;
+  }
+}
